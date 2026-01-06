@@ -1,0 +1,413 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Calibri, sans-serif;
+}
+*{
+    box-sizing: border-box;
+}
+/* for topmost part */
+.navbar {
+    height: 65px;
+    background-color: rgb(229, 217, 241);
+    display: flex;
+    align-items: center;
+    width: 100%;
+    padding: 0px 15px;
+}
+.first-section{
+    display: flex;
+    text-align: center;
+    flex: 0 0 500px;
+}
+.second-section{
+    display: flex;
+    flex:  0 0 210px;
+}
+.third-section{
+    display: flex;
+    display: flex;
+    justify-content: flex-end;
+    flex:  0 0 500px;
+}
+/* Text buttons */
+.block1{
+    padding:0px 10px;
+    min-height: 65px;
+    min-width:33%;
+    align-items: center;
+    justify-content: center;
+    display: flex;
+}
+.block2{
+    padding:0px 10px;
+    min-height: 65px;
+    min-width: 33%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.word{
+    height: 42px;
+    width: 110px;
+    font-size: 16px;
+    color: #3e3e3e;;
+    font-family: 'Poppins', sans-serif;
+    font-weight: 700;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    margin-top: 30px;
+}
+
+/* Logo Section */
+.navlogo {
+    width: 210px;
+    height: 65px;
+    display: flex;
+    align-items: center;
+    padding: 5px 10px;
+}
+
+.logo {
+    background-image: url("logo1.jpg");
+    background-size: cover;
+    background-position: center;
+    height: 63px;
+    width: 100%;
+}
+
+.block4{
+    padding-top:10px ;
+    min-width: 40px;
+    min-height: 40px;
+    padding-left: 10px;
+    padding-right: 10px;
+}
+.block5{
+    min-width: 20px;
+    min-height: 20px;
+    font-size: 20px;
+}
+/* for home contact section */
+.container2{
+    width:100%;
+    height: 52px;
+    background-color: rgb(229, 217, 241);
+    align-items: center;
+    width: 100%;
+    padding: 0px 15px;
+    display: flex;
+    justify-content: center;
+}
+.navtext{
+    display: flex;
+    flex-direction: row;
+    min-width: 800px;
+    min-height: 40px;
+}
+.section {
+    position: relative; /* For positioning dropdown */
+}
+
+.text {
+    height: 42px;
+    margin-left: 30px;
+    padding-top: 20px;
+    font-size: 16px;
+    color: #3e3e3e;
+    font-family: 'Arial';
+    font-weight: 550;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: none;
+    cursor: pointer;
+
+}
+.text {
+    height: 42px;
+    margin-left: 30px;
+    padding-top: 20px;
+    font-size: 16px;
+    color: #3e3e3e;
+    font-family: 'Arial';
+    font-weight: 550;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 2px solid transparent;
+    cursor: pointer;
+
+}
+.navtext a {
+    text-decoration: none;
+    color: #3e3e3e;
+}
+
+
+.text:hover {
+    border-bottom: 2px solid rgb(193, 32, 193);
+}
+
+.text:hover {
+    border-bottom: 2px solid rgb(193, 32, 193);
+}
+
+/* Dropdown style */
+.content {
+    display: none;
+    position: absolute;
+    top: 100%;       
+    left: 0;
+    background: #fff;
+    border-radius: 10px;  
+    padding: 15px 20px;
+    font-size: 15px;
+    color: #555;
+    font-weight: 600;
+    list-style-type: none;
+    line-height: 28px;
+    width: 220px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1); /* Soft shadow */
+    z-index: 9999;     /* Ensures it overlaps image */
+}
+
+/* Show on hover */
+.section:hover .content {
+    display: block;
+}
+
+/* Optional: hover effect on items */
+.content li:hover {
+    color: rgb(193, 32, 193);
+    cursor: pointer;
+}
+
+.block6{
+    display: flex;
+    justify-content:start;
+    max-width: 7.5px;
+    max-height: 9.56px;
+    margin-left: 1px;
+    margin-bottom: 5px;
+}
+
+/* for photo and overlap text section */
+.mainsec{
+    position: relative;
+    height: 586px;
+    width: 100%;
+    padding-right:30px;
+}
+.slide{
+    position:absolute;
+    width: 100%;
+    height: 100%;
+    animation: fade 9s infinite;
+    opacity: 0;
+    object-fit: cover;
+    object-position: center;
+}
+.slide:nth-child(1){
+    animation-delay: 0s;
+}
+.slide:nth-child(2){
+    animation-delay: 3s;
+}
+.slide:nth-child(3){
+    animation-delay: 6s;
+}
+@keyframes fade{
+    0%{opacity: 0;}
+    10%{opacity: 1;}
+    30%{opacity: 1;}
+    40%{opacity: 0;}
+    100%{opacity: 0;}
+}
+.overlay-text{
+    position:absolute;
+    bottom: 0;
+    width: 100%;
+    height: 190.59px;
+    padding-top: 25px;
+    padding-left: 25px;
+    padding-right: 25px;
+    padding-bottom: 40px;
+}
+.bighead{
+    max-width: 100%;
+    max-height: 75px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color:white;
+    font-family:"DM Serif Display" ;
+    font-size: 75px;
+    margin-bottom: 15px;
+}
+.smallhead{
+    max-width: 100%;
+    max-height: 16px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color:white;
+    font-family:"poppins,arial,sans-serif";
+    font-size: 20px;
+}
+
+.container3{
+    background-color: #f6f4fb;
+    min-width: 100%;
+    height: 583.85px;
+    padding:0px 25px;
+    align-items: center;
+    justify-content: center;
+}
+.insidepart{
+    height: 100%;
+    width: 100%;;
+    padding:60px 0px;
+    align-items: center;
+    justify-content: center;
+}
+.textpart{
+    display: flex;
+    min-width: 100%;
+    min-height: 35.59px;
+    align-items: center;
+    justify-content: center;
+}
+.text1{
+    max-width:142.12px;
+    min-height: 35.59px;
+    background-color: #efe6fe;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 5px 10px;
+    border-radius: 25px;
+}
+.category{
+    font-size: 16px;
+    color: #9B59D0;
+    font-family: "arial";
+    font-weight: 700px;
+}
+.textpart1{
+    display: flex;
+    min-width: 100%;
+    min-height: 35.59px;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 15px;
+}
+.text1{
+    max-width:150px;
+    min-height: 35.59px;
+    background-color: #efe6fe;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 5px 10px;
+    border-radius: 25px;
+}
+.category1{
+    font-size: 16px;
+    color: #9B59D0;
+    font-family: "arial black";;
+    font-weight: 700px;
+}
+.textpart2{
+    display: flex;
+    flex-direction: row;
+    min-width: 100%;
+    min-height: 45px;
+    align-items: center;
+    justify-content: center;
+}
+.category2{
+    font-size: 45px;
+    color: #9B59D0;
+    font-family: "DM-Serif Display";
+    font-weight: 900px;
+}
+.textpart3{
+    margin-top: 15px;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+}
+.category3{
+    font-size: 16px;
+    font-family: Poppins, Arial, Helvetica, sans-serif;
+    color:#2E2E2E;
+    display: flex;
+    flex-direction: row;
+}
+.picture{
+    width: 100%;
+    min-height: 293px;
+    margin-top: 15px;
+    display: flex;
+    flex-wrap: wrap;      /* THIS IS THE IMPORTANT PART */            /* optional spacing */
+}
+.part{
+    position: relative;
+    width: 33.33%;       /* 3 in one row */
+}
+.part1 {
+    position: relative;
+    width: 25%;
+    display: flex;
+    justify-content: center;
+}
+
+.part1 img {
+    width: 100%;      /* image fills its container */
+    height: auto;     /* maintain aspect ratio */
+    display: block;
+    padding: 10px;
+    border-radius: 15px;
+}
+.part img{
+    padding: 10px;
+    border-radius: 25px;
+    width: 385px;
+    height: 293px;
+    display: block;
+}
+.overlap{
+    position:absolute;
+    top: 0;
+    left:0;
+    width: 100%;
+    padding-left: 40px;
+    padding-top: 35px;
+}
+.overlapcontent{
+    font-size: 35px;
+    font-family: "DM-Serif Display";
+    color: #9B59D0;
+}
+.Lipstick{
+     background-color: #f6f4fb;
+    min-width: 100%;
+    height: 583.85px;
+    padding:0px 25px;
+    align-items: center;
+    justify-content: center;
+}
+.lipstick{
+    margin-top: 20px;
+    font-size: 35px;
+    color: #9B59D0;
+    font-family: "DM-Serif Display";
+    font-weight: 700px;
+    display: flex;
+    justify-content: center;
+}
